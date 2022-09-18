@@ -68,7 +68,7 @@ call `git remote -v` command to verify the result.
 2. Call `git merge <other_branch_name>` 
 
 **Check differences between branches**: 
-Call `git diff <other_branch_name>
+Call `git diff <other_branch_name>`
 
 
 ***
