@@ -8,5 +8,10 @@ When on  the project folder, call the command below. This will create a repo on 
 ***
 
 # Add files to git repo
+
 `git add <filename>` , or
+
 `git add -A` for all files
+
+
+***
