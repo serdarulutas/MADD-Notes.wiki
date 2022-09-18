@@ -1,3 +1,10 @@
+# Important
+
+* Use `git status` to see the project status
+* Use `git branch` to see which brances exists, and which branch you are on. 
+
+***
+
 # Create a git repo
 
 When on  the project folder, call the command below. This will create a repo on the working directory, 
