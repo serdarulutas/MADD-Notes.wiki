@@ -45,3 +45,30 @@ This is how git knows where eventually to upload the file.
 `git remote add origin <git_repo_url>`
 
 call `git remote -v` command to verify the result. 
+
+***
+# Push the code remote server
+
+`git push` or `git push origin master` 
+
+*** 
+# Download existing repo
+
+`git clone <git_url> <foldername>`
+
+***
+
+# Branches
+
+* `git branch <new_branch_name>` will create a new branch 
+* `git checkout <branch_name>` will change the branch name and **override the local code**
+
+**Merging branches:**
+1. Switch to master branch with `git checkout master`
+2. Call `git merge <other_branch_name>` 
+
+**Check differences between branches**: 
+Call `git diff <other_branch_name>
+
+
+***
