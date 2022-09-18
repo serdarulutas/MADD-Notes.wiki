@@ -19,3 +19,20 @@ When on  the project folder, call the command below. This will create a repo on 
 # Exclude files from git repo
 
 Create a hidden `.gitignore` file under the root directory and list all the files' relative paths. git will ignore each file listed in the .gitignore file
+
+
+***
+
+# Commit changes to the repo directory
+
+Call `git commit -m "<custom text message` . 
+This will keep local repo up to date. But it will not push the changes to the remote repo for you. 
+
+
+***
+
+# Assign a remote repo to the local git file
+
+This is how git knows where eventually to upload the file. 
+
+`git remote add origin <git_repo_url>`
