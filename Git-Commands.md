@@ -36,3 +36,5 @@ This will keep local repo up to date. But it will not push the changes to the re
 This is how git knows where eventually to upload the file. 
 
 `git remote add origin <git_repo_url>`
+
+call `git remote -v` command to verify the result. 
