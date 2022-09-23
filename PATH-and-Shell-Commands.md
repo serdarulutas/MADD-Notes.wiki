@@ -32,3 +32,11 @@ Result:
 > LANG=en_CA.UTF-8
 
 
+# echo
+
+`echo` can be used to display environmental variables
+
+`echo T` will return a blank text. 
+
+But `echo $T_SCREEN` will return `5`, the value of the variable
+
