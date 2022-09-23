@@ -72,5 +72,9 @@ If a wrong url is added, then make this call : `git remote set-url origin <new u
 **Check differences between branches**: 
 Call `git diff <other_branch_name>`
 
+**Delete a branch after merge**
+Call `git branch -d <branch_name>`. : Do this after the merge is successfully completed.
+
+
 
 ***
