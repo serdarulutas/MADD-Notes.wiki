@@ -44,7 +44,7 @@ But `echo $T_SCREEN` will return `5`, the value of the variable
 
 # Advanced topics
 
-## exporting a variable.
+## Exporting a variable.
 
 1. `export MESSAGE="HELLO"`
 2. `export MESSAGE_COPY=$MESSAGE` 
