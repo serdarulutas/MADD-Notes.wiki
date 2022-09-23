@@ -80,3 +80,9 @@ Call `git branch -d <branch_name>`. : Do this after the merge is successfully co
 
 
 ***
+
+# Reverting Mistakes
+
+`git reset <tag>~1` -> This will reset the git to the desired commit
+
+`git checkout <hex_code> -- <filename>` -> This will get the file from the given commit. 
