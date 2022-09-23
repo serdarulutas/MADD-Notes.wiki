@@ -60,3 +60,10 @@ Step 2 will grap the environment variable value "HELLO" and assign it to MESSAGE
 >
 > _=/usr/bin/printenv
 
+
+
+## PATH variable
+
+`echo $PATH`
+
+`PATH` is used as a list of places where programs are installed. When a program is demanded by user, the OS looks into each folder described in PATH. 
