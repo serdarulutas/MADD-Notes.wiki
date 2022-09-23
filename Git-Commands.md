@@ -46,6 +46,8 @@ This is how git knows where eventually to upload the file.
 
 call `git remote -v` command to verify the result. 
 
+If a wrong url is added, then make this call : `git remote set-url origin <new url>`
+
 ***
 # Push the code remote server
 
