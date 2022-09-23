@@ -40,3 +40,23 @@ Result:
 
 But `echo $T_SCREEN` will return `5`, the value of the variable
 
+
+
+# Advanced topics
+
+## exporting a variable.
+
+1. `export MESSAGE="HELLO"`
+2. `export MESSAGE_COPY=$MESSAGE` 
+
+Step 2 will grap the environment variable value "HELLO" and assign it to MESSAGE_COPY variable. Result is:
+
+
+> MESSAGE=HELLO
+> 
+> MESSAGECOPY=HELLO
+>
+> LANG=en_CA.UTF-8
+>
+> _=/usr/bin/printenv
+
