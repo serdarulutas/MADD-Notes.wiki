@@ -51,7 +51,9 @@ If a wrong url is added, then make this call : `git remote set-url origin <new u
 ***
 # Push the code remote server
 
-`git push` or `git push origin master` 
+`git push` or,
+
+`git push origin master`  : `origin` represents the url, and `master` represents the branch we are uploading. 
 
 *** 
 # Download existing repo
