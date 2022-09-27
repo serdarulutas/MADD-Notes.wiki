@@ -100,3 +100,6 @@ Call `git branch -d <branch_name>`. : Do this after the merge is successfully co
 `git branch --set-upstream-to=origin/master` -> This will make sure the local master brach will track the remote master-branch on github.com
 
 `git fetch` downloads the remote depository without overriding local depository. 
+
+
+`git show HEAD~1 HEAD~4`
