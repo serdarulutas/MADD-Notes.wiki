@@ -102,4 +102,6 @@ Call `git branch -d <branch_name>`. : Do this after the merge is successfully co
 `git fetch` downloads the remote depository without overriding local depository. 
 
 
-`git show HEAD~1 HEAD~4`
+`git show HEAD~1` will display code changes in that commit
+
+`git diff HEAD~2 HEAD~7` will display the code difference
