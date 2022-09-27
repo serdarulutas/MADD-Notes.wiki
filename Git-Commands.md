@@ -93,4 +93,5 @@ Call `git branch -d <branch_name>`. : Do this after the merge is successfully co
 # Some other commands
 
 `git config --list` will list existing configuration
+
 `git config --global <property_name> <property_value>` will update the global config file. example : `git config --global user.name "serdar ulutas"`
